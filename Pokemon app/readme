@@ -1,0 +1,4 @@
+Esta Pokédex web usa la PokeAPI para mostrar Pokémon y sus datos principales.
+Solo hay que abrir index.html en un navegador con internet. 
+Está hecha con JavaScript puro y guarda favoritos y búsquedas recientes usando LocalStorage.
+Elegí un diseño oscuro, paginación y que sea responsive y agradable de usar.

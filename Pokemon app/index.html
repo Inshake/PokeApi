@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Pokédex Web</title>
+</head>
+<body>
+    <div class="header">
+        <img src="img/Pokemon app.png" alt="Logo Pokédex">
+    </div>
+
+    <div class="buscador">
+        <label for="buscador" class="lblBuscador">Nombre de Pokémon</label>
+        <input type="text" id="buscador" placeholder="Pikachu">
+        <button id="btnBuscar">Buscar</button>
+    </div>
+
+    <div class="sidebars">
+        <div class="sidebar" id="ultimas-busquedas">
+            <h3>Últimas búsquedas</h3>
+            <ul></ul>
+        </div>
+        <div class="sidebar" id="favoritos">
+            <h3>Favoritos</h3>
+            <ul></ul>
+        </div>
+    </div>
+
+    <main class="container">
+        <div id="pokemon-list" class="pokemon-list"></div>
+        <div id="pagination" class="pagination"></div>
+    </main>
+
+    <div class="footer">
+        <p>Hecho por: Iñaki Clara</p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

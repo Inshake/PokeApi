@@ -1,0 +1,230 @@
+/* BODY GENERAL */
+body {
+    background-color: #121212;
+    color: #eee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* BUSCADOR */
+.buscador {
+    margin-top: 10px;
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    padding: 10px;
+}
+
+input {
+    border-radius: 5px;
+    height: 30px;
+    width: 200px;
+    text-align: center;
+    border: 1px solid #444;
+    background-color: #1E1E1E;
+    color: #eee;
+}
+
+#btnBuscar {
+    border-radius: 5px;
+    height: 30px;
+    width: 100px;
+    margin-top: 10px;
+    background-color: #3D7DCA;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+#btnBuscar:hover {
+    background-color: #FFCC01;
+    color: #000;
+}
+
+.lblBuscador {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+/* SIDE BARS */
+.sidebars {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.sidebar {
+    background: #1E1E1E;
+    border: 2px solid #EE1515;
+    border-radius: 10px;
+    padding: 10px;
+    width: 180px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.sidebar li:hover {
+    background: #3D7DCA;
+}
+
+/* GRID DE POKÉMON */
+.pokemon-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.pokemon-item {
+    background: #1E1E1E;
+    border: 3px solid #EE1515;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: transform 0.2s;
+}
+
+.pokemon-item:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.7);
+}
+
+.pokemon-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.pokemon-item h2 {
+    font-size: 1.2rem;
+    margin: 5px 0;
+    text-transform: capitalize;
+}
+
+.pokemon-item p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    background-color: #3D7DCA;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+}
+
+.pagination button:hover {
+    background-color: #FFCC01;
+    color: #000;
+    transform: scale(1.05);
+}
+
+.pagination span {
+    background: #1E1E1E;
+    padding: 6px 14px;
+    border: 2px solid #EE1515;
+    border-radius: 12px;
+    color: #eee;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.footer {
+    margin-top: 40px;
+    background-color: #1E1E1E;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    border-top: 4px solid #EE1515;
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.5);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .sidebars {
+        flex-direction: column;
+        align-items: center;
+    }
+    .sidebar {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+}
+
+#favBtn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: #EE1515; /* rojo Pokémon */
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    transition: all 0.2s ease-in-out;
+}
+
+#favBtn:hover {
+    background-color: #FFCC01; /* amarillo Pikachu */
+    color: #000;
+    transform: scale(1.05);
+}
